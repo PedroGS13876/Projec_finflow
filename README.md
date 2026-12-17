@@ -1,29 +1,56 @@
-# Welcome to your Lovable project
+# FinFlow
 
-This project was built with [Lovable](https://lovable.dev).
+Aplicativo web de controle financeiro para uso pessoal e empresarial.
 
-## Build with Lovable
+## Funcionalidades
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+- Login e autenticação de usuários
+- Cadastro de contas e categorias
+- Lançamentos à vista, parcelados e fixos
+- Controle de cartão de crédito por fatura
+- Transferências entre contas e saldo por conta
+- Painel com gráficos e filtro por mês
+- Testes automatizados
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## Tecnologias
 
-## Development
+Next.js 15 · TypeScript · React · Supabase (PostgreSQL) · Tailwind CSS
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Como rodar localmente
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+1. Clone o repositório e instale as dependências:
 
-## Built with
+   ```
+   git clone https://github.com/PedroGS13876/Projec_finflow.git
+   cd Projec_finflow
+   npm install
+   ```
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+2. Crie um projeto no Supabase e aplique as migrações SQL do projeto.
+
+3. Crie o arquivo `.env.local` com as chaves do seu Supabase:
+
+   ```
+   NEXT_PUBLIC_SUPABASE_URL=
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=
+   ```
+
+4. Rode o projeto:
+
+   ```
+   npm run dev
+   ```
+
+Testes: `npm test` · Verificação de tipos: `npm run typecheck`
+
+## Screenshots
+
+(adicionar prints do painel e dos lançamentos)
+
+## Status
+
+Em desenvolvimento. Próximas etapas: importação de extratos bancários, metas, relatórios e módulo empresarial.
+
+## Autor
+
+Pedro Garcia Schunck, estudante de Engenharia de Software.
